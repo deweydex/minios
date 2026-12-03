@@ -11,6 +11,7 @@ Planning:
 
 Coding Part:
   - Step 1: We printed "Welcome to Super Calculator 3000 " so it shows you are in calculator app.
-  - Step 2: We created Function to show if user wanted to enter / exit the calculaltor by typing yes or no.
+  - Step 2: We created Function to show if user wanted to enter / exit the calculator by typing yes or no...
+  - (COMING SOON)
 
 
