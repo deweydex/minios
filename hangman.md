@@ -1,6 +1,6 @@
 hangman game thoughts and planning                                                                    TEXT FILE 
- GAME TIME BABY
- so we want to create a hangman game that gives the users an x amount of attempts before he/she loses, we want to tell the user after each try whether or not the letter they used is correct and where it goes on the list 
+ -GAME TIME BABY
+ SOOO we want to create a hangman game that gives the users an x amount of attempts before he/she loses, we want to tell the user after each try whether or not the letter they used is correct and where it goes on the list 
  we can keep the hangman word betwen 5 and 7 letters for simplicity 
  the user will have between 5/7 lives before they lose 
 we want to keep the word the user is trying to guess in lowercase
