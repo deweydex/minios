@@ -1,4 +1,4 @@
-# dewmini export — 2026-12-03
+# hangman project
 #
 # The `# %%` lines below mark where one cell ends and the next
 # begins. Python ignores them, so this file runs as an ordinary
