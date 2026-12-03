@@ -37,3 +37,17 @@ if choice == "q":
     print("Goodbye.")
 break
     print("That is not on the menu:", choice)
+# your login here
+usernames = ("alex",  "odunayo")
+passwords = ("value", "weekdays")
+
+username = input(">")
+if username in usernames:
+    print("welcome", username, "!")
+elif username not in  usernames:
+    print("username does not exit")
+password = input(">")
+if password in passwords :
+    print("your password is correct", password,"!")
+elif password not in passwords:
+    print("passwords in incorect")
